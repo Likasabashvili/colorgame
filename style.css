@@ -1,0 +1,30 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 20px;
+  background-color: lightgrey;
+}
+h1 {
+  color: hotpink;
+  border-bottom: solid 1px grey;
+}
+.game-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+button {
+  margin: 5px;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  color: hotpink;
+  background: lightgrey;
+}
+
+#color-name {
+  font-size: 20px;
+  margin-top: 20px;
+}
